@@ -6,6 +6,7 @@
 **원문**: [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 
 **번역**: [Google TypeScript Style Guide 소개](https://velog.io/@feels_bot_man/Google-TypeScript-Style-Guide-%EC%86%8C%EA%B0%9C)
+
 velog 페이지로, 원하는 부분을 읽으려면 페이지마다 있는 GTS(Google Typescript Styleguide) 목차를 참고하십시오.
 
 ## 원문의 코드 스타일과 다른 규칙
