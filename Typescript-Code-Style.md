@@ -21,3 +21,5 @@ gts는 Google의 TypeScript 스타일 가이드이며, 코드 포매터(formatte
 
 ## 설정 방법
 해당 프로젝트는 ESLINT, GTS(Google Typescript Style)의 스타일러, Next-lint가 적용되어있습니다.
+
+별도의 설정 필요 없이 바로 프로젝트를 Intellij로 import하면 됩니다.
