@@ -1,6 +1,6 @@
 # 개요
 이 문서는 이 프로젝트에 적용될 코드 스타일에 대한 설명입니다.
-이 프로젝트의 코딩 스타일은 Google Java Style Guide 를 참고합니다.
+이 프로젝트의 코딩 스타일은 Google Typescript Style Guide 를 참고합니다.
 
 # 코드 스타일 가이드
 **원문**: [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
