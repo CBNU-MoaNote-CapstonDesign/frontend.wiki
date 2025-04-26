@@ -39,4 +39,4 @@ npm install
 ```bash
 npm run dev
 ```
-로컬에서 개발 서버를 실행. http://localhost:3000에서 열릴 것입니다.
+로컬에서 개발 서버를 실행. http://localhost:3000 에서 열릴 것입니다.
