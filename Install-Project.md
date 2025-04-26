@@ -10,6 +10,11 @@ Intellij or VScode
 git clone https://github.com/CBNU-MoaNote-CapstonDesign/frontend.git
 ```
 
+개발 브랜치는 보통 develope에 통합됩니다. develope 브랜치에서 작업하는 것을 추천합니다.
+```bash
+git checkout -b develope origin/develope
+```
+
 2. Install node and npm (WSL or Ubuntu)
 참고 : https://nodejs.org/en/download
 
