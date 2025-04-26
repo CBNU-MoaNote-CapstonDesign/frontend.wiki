@@ -20,7 +20,9 @@ git checkout -b develope origin/develope
 
 
 3. 프로젝트 import
+
 ![image](https://github.com/user-attachments/assets/d7b0d8b2-dd48-4dd8-80cd-168cf47f3a10)
+
 Intellij의 경우 위 방식으로 프로젝트 import
 
 4. .env.local.example 복사
